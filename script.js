@@ -31,7 +31,7 @@ const projects = [
     },
     {
         title: "Trabalho de landing page",
-        description: "Uma serviço frilance feito para a criaçao de uma landing page para mostrar os servicios do cliente e seus produtos para venda",
+        description: "Um serviço freelance feito para a criação de uma landing Page para mostrar os serviços do cliente e seus produtos para venda.",
         image: "img/img6.png",
         link: "https://fsbbambiental.com.br/",
         tags: ["HTML", "CSS", "JavaScript", "PHP", "UX/UI"]
