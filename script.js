@@ -1,6 +1,14 @@
 const skills = ["HTML", "CSS", "UX/UI", "Bootstrap 5", "JavaScript", "C#", "C/C++", "Python", "PHP"];
 
 const projects = [
+    
+    {
+        title: "Pixel Land",
+        description: "Projeto de um jogo feito em Godot com mecanicas de jogos classicos como Mario e Sonic",
+        image: "img/img8.png",
+        link: "https://fffadini.itch.io/pixel-land",
+        tags: ["Godot", "Pyxel Editor"]
+    },
     {
         title: "Projeto jogo Clone Asteroid",
         description: "Projeto criado com Html, JavaScript, CSS e Bootstrap 5. Focado em uma grande utilizaçao do Bootstrap e Css",
